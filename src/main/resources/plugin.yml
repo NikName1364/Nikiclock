@@ -1,0 +1,4 @@
+name: NikiClock
+main: ru.nikigrief.watches.NikiClock
+version: 1.0
+api-version: '1.21'
